@@ -68,7 +68,9 @@
   /* ---------------- STORAGE ---------------- */
   var STATE_KEY = 'cla_quiz_state_' + CONFIG.QUIZ_ID;
   var DONE_KEY = 'cla_quiz_done_' + CONFIG.QUIZ_ID;
-  var PREVIEW = !CONFIG.SCRIPT_URL;
+  // When the page is served by Apps Script itself, call the server directly
+  var GAS = typeof google !== 'undefined' && google.script && google.script.run;
+  var PREVIEW = !GAS && !CONFIG.SCRIPT_URL;
 
   function load(key, fallback) {
     try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; }
@@ -119,6 +121,15 @@
 
   /* ---------------- SERVER ---------------- */
   function callServer(payload) {
+    if (GAS) {
+      return new Promise(function (resolve, reject) {
+        var t = setTimeout(function () { reject(new Error('timeout')); }, CONFIG.REQUEST_TIMEOUT_MS);
+        google.script.run
+          .withSuccessHandler(function (res) { clearTimeout(t); resolve(res); })
+          .withFailureHandler(function (err) { clearTimeout(t); reject(err); })
+          .api(payload);
+      });
+    }
     var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, CONFIG.REQUEST_TIMEOUT_MS) : null;
     return fetch(CONFIG.SCRIPT_URL, {
@@ -287,7 +298,7 @@
 
   function enterQuiz() {
     document.body.classList.add('in-quiz');
-    history.pushState({ quiz: true }, '', location.href);
+    try { history.pushState({ quiz: true }, '', location.href); } catch (e) { /* inside a sandboxed frame */ }
     $('q-who').textContent = state.student.name;
     $('q-meta').textContent = state.student.cls + ' \u00b7 ' + state.student.id;
     show('screen-quiz');
@@ -565,7 +576,7 @@
   // No going back with the browser Back button
   window.addEventListener('popstate', function () {
     if (state && state.phase === 'quiz') {
-      history.pushState({ quiz: true }, '', location.href);
+      try { history.pushState({ quiz: true }, '', location.href); } catch (e) { /* inside a sandboxed frame */ }
       toast('You cannot go back to a previous question.');
     }
   });
