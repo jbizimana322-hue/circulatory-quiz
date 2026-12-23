@@ -25,40 +25,40 @@
   /* ---------------- QUESTIONS (no answers here) ---------------- */
   var TF = [{ k: 'T', t: 'True' }, { k: 'F', t: 'False' }];
   var QUESTIONS = [
-    { id: 1, type: 'single', text: 'What is the main job of the human circulatory system?',
+    { id: 1, topic: 'general', type: 'single', text: 'What is the main job of the human circulatory system?',
       options: [{ k: 'A', t: 'To help the body digest food' }, { k: 'B', t: 'To transport blood, oxygen and nutrients around the body' }, { k: 'C', t: 'To make bones grow' }, { k: 'D', t: 'To control body movement' }] },
-    { id: 2, type: 'single', text: 'Which organ pumps blood around the body?',
+    { id: 2, topic: 'general', type: 'single', text: 'Which organ pumps blood around the body?',
       options: [{ k: 'A', t: 'Lungs' }, { k: 'B', t: 'Brain' }, { k: 'C', t: 'Heart' }, { k: 'D', t: 'Stomach' }] },
-    { id: 3, type: 'tf', text: 'The heart is a muscular organ that pumps blood.', options: TF },
-    { id: 4, type: 'single', text: 'Which blood vessels carry blood away from the heart?',
+    { id: 3, topic: 'general', type: 'tf', text: 'The heart is a muscular organ that pumps blood.', options: TF },
+    { id: 4, topic: 'vessels', type: 'single', text: 'Which blood vessels carry blood away from the heart?',
       options: [{ k: 'A', t: 'Veins' }, { k: 'B', t: 'Arteries' }, { k: 'C', t: 'Capillaries' }, { k: 'D', t: 'Nerves' }] },
-    { id: 5, type: 'single', text: 'Which blood vessels carry blood back towards the heart?',
+    { id: 5, topic: 'vessels', type: 'single', text: 'Which blood vessels carry blood back towards the heart?',
       options: [{ k: 'A', t: 'Veins' }, { k: 'B', t: 'Arteries' }, { k: 'C', t: 'Capillaries' }, { k: 'D', t: 'Bones' }] },
-    { id: 6, type: 'single', text: 'What is the main function of capillaries?',
+    { id: 6, topic: 'vessels', type: 'single', text: 'What is the main function of capillaries?',
       options: [{ k: 'A', t: 'They pump blood' }, { k: 'B', t: 'They store blood' }, { k: 'C', t: 'They allow substances to pass between blood and body cells' }, { k: 'D', t: 'They make blood' }] },
-    { id: 7, type: 'tf', text: 'Arteries usually have thick, strong and elastic walls because blood flows through them under high pressure.', options: TF },
-    { id: 8, type: 'single', text: 'What is the main use of valves in veins?',
+    { id: 7, topic: 'vessels', type: 'tf', text: 'Arteries usually have thick, strong and elastic walls because blood flows through them under high pressure.', options: TF },
+    { id: 8, topic: 'vessels', type: 'single', text: 'What is the main use of valves in veins?',
       options: [{ k: 'A', t: 'To make blood red' }, { k: 'B', t: 'To stop blood from flowing backwards' }, { k: 'C', t: 'To pump blood out of the heart' }, { k: 'D', t: 'To carry air' }] },
-    { id: 9, type: 'tf', text: 'Most veins contain valves that help blood move in one direction towards the heart.', options: TF },
-    { id: 10, type: 'multi', select: 2, text: 'Which are functions of the circulatory system? Select TWO.',
+    { id: 9, topic: 'vessels', type: 'tf', text: 'Most veins contain valves that help blood move in one direction towards the heart.', options: TF },
+    { id: 10, topic: 'general', type: 'multi', text: 'Which are functions of the circulatory system?',
       options: [{ k: 'A', t: 'Carrying oxygen to body cells' }, { k: 'B', t: 'Carrying nutrients to body cells' }, { k: 'C', t: 'Breaking food into smaller pieces in the stomach' }, { k: 'D', t: 'Making the body\u2019s bones' }] },
-    { id: 11, type: 'single', text: 'Which part of the blood carries oxygen around the body?',
+    { id: 11, topic: 'blood', type: 'single', text: 'Which part of the blood carries oxygen around the body?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 12, type: 'single', text: 'Which blood component helps the body fight germs and infections?',
+    { id: 12, topic: 'blood', type: 'single', text: 'Which blood component helps the body fight germs and infections?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 13, type: 'single', text: 'Which blood component helps blood to clot and stop bleeding?',
+    { id: 13, topic: 'blood', type: 'single', text: 'Which blood component helps blood to clot and stop bleeding?',
       options: [{ k: 'A', t: 'Plasma' }, { k: 'B', t: 'Red blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'White blood cells' }] },
-    { id: 14, type: 'single', text: 'What is the liquid part of blood called?',
+    { id: 14, topic: 'blood', type: 'single', text: 'What is the liquid part of blood called?',
       options: [{ k: 'A', t: 'Plasma' }, { k: 'B', t: 'Platelets' }, { k: 'C', t: 'Haemoglobin' }, { k: 'D', t: 'Capillary' }] },
-    { id: 15, type: 'multi', select: 4, text: 'Which are parts of blood? Select FOUR.',
+    { id: 15, topic: 'blood', type: 'multi', text: 'Which are parts of blood?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 16, type: 'tf', text: 'Anaemia can happen when a person has too little haemoglobin or too few healthy red blood cells.', options: TF },
-    { id: 17, type: 'single', text: 'Which disease affects the way blood sugar is controlled, rather than being a disease of the blood itself?',
+    { id: 16, topic: 'disorders', type: 'tf', text: 'Anaemia can happen when a person has too little haemoglobin or too few healthy red blood cells.', options: TF },
+    { id: 17, topic: 'disorders', type: 'single', text: 'Which disease affects the way blood sugar is controlled, rather than being a disease of the blood itself?',
       options: [{ k: 'A', t: 'Sickle cell disease' }, { k: 'B', t: 'Haemophilia' }, { k: 'C', t: 'Anaemia' }, { k: 'D', t: 'Diabetes' }] },
-    { id: 18, type: 'single', text: 'What is sickle cell disease?',
+    { id: 18, topic: 'disorders', type: 'single', text: 'What is sickle cell disease?',
       options: [{ k: 'A', t: 'A condition in which some red blood cells become hard and sickle-shaped' }, { k: 'B', t: 'An infection caused by a virus in the lungs' }, { k: 'C', t: 'A disease that makes bones disappear' }, { k: 'D', t: 'A condition in which the heart stops growing' }] },
-    { id: 19, type: 'tf', text: 'Haemophilia is a condition in which blood does not clot properly, so bleeding may last longer.', options: TF },
-    { id: 20, type: 'multi', select: 2, text: 'Which habits help keep the heart and circulatory system healthy? Select TWO.',
+    { id: 19, topic: 'disorders', type: 'tf', text: 'Haemophilia is a condition in which blood does not clot properly, so bleeding may last longer.', options: TF },
+    { id: 20, topic: 'general', type: 'multi', text: 'Which habits help keep the heart and circulatory system healthy?',
       options: [{ k: 'A', t: 'Being physically active' }, { k: 'B', t: 'Eating a balanced diet' }, { k: 'C', t: 'Smoking cigarettes' }, { k: 'D', t: 'Eating only sugary foods' }] }
   ];
   var TOTAL_MARKS = QUESTIONS.length * CONFIG.MARKS_PER_QUESTION;
@@ -86,13 +86,40 @@
     });
     window.scrollTo(0, 0);
   }
+  // Strong random numbers (crypto) so every learner gets a truly different order
+  function randInt(n) {
+    if (window.crypto && crypto.getRandomValues) {
+      var buf = new Uint32Array(1), limit = Math.floor(4294967296 / n) * n;
+      do { crypto.getRandomValues(buf); } while (buf[0] >= limit);
+      return buf[0] % n;
+    }
+    return Math.floor(Math.random() * n);
+  }
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
+      var j = randInt(i + 1);
       var t = a[i]; a[i] = a[j]; a[j] = t;
     }
     return a;
+  }
+  // Shuffle the questions so that questions on the same topic, and True/False
+  // questions, are never next to each other (one cannot give a hint for the next).
+  function shuffleQuestions(qs) {
+    var ids = qs.map(function (q) { return q.id; });
+    function ok(order) {
+      for (var i = 1; i < order.length; i++) {
+        var a = QMAP[order[i - 1]], b = QMAP[order[i]];
+        if (a.topic === b.topic) return false;
+        if (a.type === 'tf' && b.type === 'tf') return false;
+      }
+      return true;
+    }
+    for (var tries = 0; tries < 20000; tries++) {
+      var order = shuffle(ids);
+      if (ok(order)) return order;
+    }
+    return shuffle(ids); // fallback (practically never needed)
   }
   function cleanSpaces(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
   function titleCase(s) { return s.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, function (m, p, c) { return p + c.toUpperCase(); }); }
@@ -272,7 +299,7 @@
      ================================================================ */
   function beginAttempt(who) {
     var order = QUESTIONS.map(function (q) { return q.id; });
-    if (CONFIG.SHUFFLE_QUESTIONS) order = shuffle(order);
+    if (CONFIG.SHUFFLE_QUESTIONS) order = shuffleQuestions(QUESTIONS);
     var optOrder = {};
     QUESTIONS.forEach(function (q) {
       var keys = q.options.map(function (o) { return o.k; });
@@ -315,7 +342,7 @@
 
     var badge = $('q-type');
     badge.className = 'badge' + (q.type === 'multi' ? ' multi' : q.type === 'tf' ? ' tf' : '');
-    badge.textContent = q.type === 'multi' ? 'Select ' + (q.select === 2 ? 'TWO' : q.select === 4 ? 'FOUR' : q.select)
+    badge.textContent = q.type === 'multi' ? 'Choose all correct answers'
       : q.type === 'tf' ? 'True or False' : 'Choose one';
 
     $('q-text').textContent = n + '. ' + q.text;
@@ -359,8 +386,7 @@
     if (q.type === 'multi') {
       var at = sel.indexOf(key);
       if (at >= 0) sel.splice(at, 1);
-      else if (sel.length < q.select) sel.push(key);
-      else { toast('You can choose only ' + q.select + '. Untick one first.'); return; }
+      else sel.push(key);
     } else {
       sel = [key];
     }
@@ -370,22 +396,21 @@
   }
 
   function isAnswered(q, sel) {
-    return q.type === 'multi' ? sel.length === q.select : sel.length === 1;
+    return q.type === 'multi' ? sel.length >= 1 : sel.length === 1;
   }
 
   function refreshSelection() {
     var q = currentQ();
     var sel = state.sel;
-    var full = q.type === 'multi' && sel.length >= q.select;
     Array.prototype.forEach.call($('q-options').children, function (b) {
       var on = sel.indexOf(b.dataset.key) >= 0;
       b.setAttribute('aria-checked', on ? 'true' : 'false');
-      b.classList.toggle('disabled', full && !on);
     });
     var ok = isAnswered(q, sel);
     $('btn-next').disabled = !ok;
     var hint = '';
-    if (q.type === 'multi') hint = 'Chosen ' + sel.length + ' of ' + q.select + (ok ? ' \u2714' : '');
+    // The number of correct answers is never shown
+    if (q.type === 'multi') hint = 'More than one answer may be correct. Tick every correct answer.';
     else if (!ok) hint = 'Choose an answer to continue.';
     $('q-hint').textContent = hint;
   }

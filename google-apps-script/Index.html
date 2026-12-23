@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#9f1239">
+  <meta name="theme-color" content="#166534">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,20 +13,20 @@
    Mobile-first styles
    ============================================================ */
 :root {
-  --blood: #be123c;
-  --blood-dark: #9f1239;
-  --blood-deep: #4c0519;
+  --brand: #15803d;
+  --brand-dark: #166534;
+  --brand-deep: #14532d;
   --vein: #1e3a8a;
-  --ink: #1f1a24;
-  --muted: #6b6275;
-  --line: #ece4ea;
+  --ink: #17211b;
+  --muted: #5f6b63;
+  --line: #e2ece5;
   --card: #ffffff;
-  --bg1: #fff1f2;
-  --bg2: #eef2ff;
+  --bg1: #f0fdf4;
+  --bg2: #ecfeff;
   --ok: #15803d;
   --warn: #d97706;
   --radius: 18px;
-  --shadow: 0 18px 40px -18px rgba(76, 5, 25, .35), 0 2px 6px rgba(76, 5, 25, .06);
+  --shadow: 0 18px 40px -18px rgba(5,46,22, .35), 0 2px 6px rgba(5,46,22, .06);
   --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
@@ -35,7 +35,7 @@ html, body { margin: 0; padding: 0; }
 body {
   font-family: var(--font);
   color: var(--ink);
-  background: linear-gradient(160deg, var(--bg1) 0%, #fdf4ff 45%, var(--bg2) 100%);
+  background: linear-gradient(160deg, var(--bg1) 0%, #f7fee7 45%, var(--bg2) 100%);
   background-attachment: fixed;
   min-height: 100vh;
   min-height: 100dvh;
@@ -49,7 +49,7 @@ input { user-select: text; -webkit-user-select: text; }
 .bg-cells { position: fixed; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
 .bg-cells span {
   position: absolute; border-radius: 50%;
-  background: radial-gradient(circle at 50% 50%, rgba(190,18,60,.10) 0 35%, rgba(190,18,60,.18) 36% 60%, transparent 61%);
+  background: radial-gradient(circle at 50% 50%, rgba(21,128,61,.10) 0 35%, rgba(21,128,61,.18) 36% 60%, transparent 61%);
   animation: float 22s linear infinite;
 }
 .bg-cells span:nth-child(1) { width: 140px; height: 140px; left: -30px; top: 8%; animation-duration: 26s; }
@@ -80,14 +80,14 @@ input { user-select: text; -webkit-user-select: text; }
 .logo {
   width: 72px; height: 72px; margin: 0 auto 10px;
   display: grid; place-items: center;
-  color: var(--blood);
+  color: var(--brand);
   background: #fff; border-radius: 22px; box-shadow: var(--shadow);
   animation: beat 1.4s ease-in-out infinite;
 }
 .logo svg { width: 46px; height: 46px; }
 @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.08); } 30% { transform: scale(1); } 45% { transform: scale(1.05); } }
-.school { margin: 0; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--blood-dark); }
-.brand h1 { margin: 4px 0 0; font-size: clamp(1.45rem, 5.4vw, 2rem); line-height: 1.2; font-weight: 800; color: var(--blood-deep); }
+.school { margin: 0; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--brand-dark); }
+.brand h1 { margin: 4px 0 0; font-size: clamp(1.45rem, 5.4vw, 2rem); line-height: 1.2; font-weight: 800; color: var(--brand-deep); }
 .subtitle { margin: 2px 0 0; color: var(--muted); font-weight: 500; }
 
 /* ---------- Card ---------- */
@@ -101,13 +101,13 @@ input { user-select: text; -webkit-user-select: text; }
 @media (min-width: 560px) { .card { padding: 28px; } }
 
 .facts { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0; margin: 0 0 16px; }
-.facts li { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-radius: 14px; padding: 10px 6px; text-align: center; }
-.facts strong { display: block; font-size: 1.2rem; color: var(--blood-dark); font-weight: 800; }
+.facts li { background: linear-gradient(135deg, #f0fdf4, #dcfce7); border-radius: 14px; padding: 10px 6px; text-align: center; }
+.facts strong { display: block; font-size: 1.2rem; color: var(--brand-dark); font-weight: 800; }
 .facts span { font-size: .75rem; color: var(--muted); font-weight: 500; }
 
-.rules { border: 1px solid var(--line); border-radius: 14px; padding: 4px 14px; margin-bottom: 18px; background: #fffbfc; }
-.rules summary { cursor: pointer; font-weight: 700; padding: 8px 0; color: var(--blood-deep); }
-.rules ol { margin: 0 0 10px; padding-left: 20px; font-size: .9rem; color: #3f3946; }
+.rules { border: 1px solid var(--line); border-radius: 14px; padding: 4px 14px; margin-bottom: 18px; background: #f7fdf9; }
+.rules summary { cursor: pointer; font-weight: 700; padding: 8px 0; color: var(--brand-deep); }
+.rules ol { margin: 0 0 10px; padding-left: 20px; font-size: .9rem; color: #334139; }
 .rules li { margin: 4px 0; }
 
 /* ---------- Form ---------- */
@@ -121,14 +121,14 @@ input { user-select: text; -webkit-user-select: text; }
   border: 1.6px solid var(--line); background: #fff; color: var(--ink);
   transition: border-color .2s, box-shadow .2s;
 }
-.field input:focus { outline: none; border-color: var(--blood); box-shadow: 0 0 0 4px rgba(190,18,60,.12); }
-.field input[readonly] { background: #f8f5f7; color: var(--muted); cursor: default; }
+.field input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 4px rgba(21,128,61,.12); }
+.field input[readonly] { background: #f4f7f5; color: var(--muted); cursor: default; }
 .field input.invalid { border-color: #dc2626; }
 #f-id { text-transform: uppercase; letter-spacing: .05em; }
 .err { display: block; min-height: 1em; color: #dc2626; font-size: .78rem; margin-top: 3px; }
 
 .check { display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; cursor: pointer; margin-top: 4px; }
-.check input { width: 20px; height: 20px; accent-color: var(--blood); margin-top: 2px; flex: none; }
+.check input { width: 20px; height: 20px; accent-color: var(--brand); margin-top: 2px; flex: none; }
 
 .form-msg { min-height: 1.2em; margin: 8px 0; font-size: .9rem; font-weight: 500; color: #b91c1c; }
 .form-msg.info { color: var(--vein); }
@@ -144,8 +144,8 @@ input { user-select: text; -webkit-user-select: text; }
 .btn-lg { width: 100%; padding: 15px 20px; font-size: 1.05rem; margin-top: 8px; }
 .btn-primary {
   color: #fff;
-  background: linear-gradient(135deg, var(--blood) 0%, var(--blood-dark) 100%);
-  box-shadow: 0 10px 22px -10px rgba(190,18,60,.8);
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
+  box-shadow: 0 10px 22px -10px rgba(21,128,61,.8);
 }
 .btn-primary:hover:not(:disabled) { transform: translateY(-1px); }
 .btn-primary:active:not(:disabled) { transform: translateY(1px); }
@@ -157,13 +157,13 @@ input { user-select: text; -webkit-user-select: text; }
 /* ---------- Quiz top ---------- */
 .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 4px 0 10px; }
 .who { min-width: 0; }
-.who-name { display: block; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--blood-deep); }
+.who-name { display: block; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--brand-deep); }
 .who-meta { display: block; font-size: .78rem; color: var(--muted); }
 
 .timer { position: relative; width: 62px; height: 62px; flex: none; }
 .timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
 .timer circle { fill: none; stroke-width: 4.5; }
-.timer .track { stroke: #fde2e7; }
+.timer .track { stroke: #dcfce7; }
 .timer .bar { stroke: var(--ok); stroke-linecap: round; stroke-dasharray: 119.38; stroke-dashoffset: 0; transition: stroke .3s; }
 .timer span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
 .timer.warn .bar { stroke: var(--warn); }
@@ -171,8 +171,8 @@ input { user-select: text; -webkit-user-select: text; }
 .timer.danger span { color: #dc2626; animation: pulse .9s ease-in-out infinite; }
 @keyframes pulse { 50% { transform: scale(1.15); } }
 
-.progress { height: 8px; background: rgba(190,18,60,.12); border-radius: 99px; overflow: hidden; margin-bottom: 14px; }
-.progress-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--blood), #f43f5e); border-radius: 99px; transition: width .4s ease; }
+.progress { height: 8px; background: rgba(21,128,61,.12); border-radius: 99px; overflow: hidden; margin-bottom: 14px; }
+.progress-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--brand), #22c55e); border-radius: 99px; transition: width .4s ease; }
 
 /* ---------- Question card ---------- */
 .qcard.swap { animation: swap .35s ease both; }
@@ -183,8 +183,8 @@ input { user-select: text; -webkit-user-select: text; }
 .qhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
 .qnum { font-size: .82rem; font-weight: 600; color: var(--muted); }
 .badge { font-size: .72rem; font-weight: 700; padding: 4px 10px; border-radius: 99px; background: #e0e7ff; color: var(--vein); text-transform: uppercase; letter-spacing: .05em; }
-.badge.multi { background: #fce7f3; color: #9d174d; }
-.badge.tf { background: #dcfce7; color: #166534; }
+.badge.multi { background: #ccfbf1; color: #115e59; }
+.badge.tf { background: #fef3c7; color: #92400e; }
 .qtext { font-size: clamp(1.05rem, 4.2vw, 1.3rem); line-height: 1.45; margin: 4px 0 16px; font-weight: 700; }
 
 .options { display: grid; gap: 10px; }
@@ -196,18 +196,18 @@ input { user-select: text; -webkit-user-select: text; }
   padding: 13px 14px; cursor: pointer; min-height: 56px;
   transition: border-color .15s, background .15s, transform .1s, box-shadow .15s;
 }
-.opt:hover { border-color: #fda4af; }
+.opt:hover { border-color: #86efac; }
 .opt:active { transform: scale(.99); }
-.opt:focus-visible { outline: 3px solid rgba(190,18,60,.35); outline-offset: 2px; }
+.opt:focus-visible { outline: 3px solid rgba(21,128,61,.35); outline-offset: 2px; }
 .opt .key {
   flex: none; width: 34px; height: 34px; border-radius: 10px;
   display: grid; place-items: center; font-weight: 800; font-size: .9rem;
-  background: #fff1f2; color: var(--blood-dark); transition: background .15s, color .15s;
+  background: #f0fdf4; color: var(--brand-dark); transition: background .15s, color .15s;
 }
 .opt.square .key { border-radius: 8px; }
 .opt .txt { flex: 1; }
-.opt[aria-checked="true"] { border-color: var(--blood); background: #fff1f2; box-shadow: 0 6px 16px -10px rgba(190,18,60,.7); }
-.opt[aria-checked="true"] .key { background: var(--blood); color: #fff; }
+.opt[aria-checked="true"] { border-color: var(--brand); background: #f0fdf4; box-shadow: 0 6px 16px -10px rgba(21,128,61,.7); }
+.opt[aria-checked="true"] .key { background: var(--brand); color: #fff; }
 .options.tf .opt { justify-content: center; font-weight: 700; font-size: 1.05rem; }
 .options.tf .opt .key { display: none; }
 .opt.disabled { opacity: .5; cursor: not-allowed; }
@@ -219,27 +219,27 @@ input { user-select: text; -webkit-user-select: text; }
 .result { text-align: center; padding-top: 30px; padding-bottom: 30px; }
 .sending h2 { margin: 16px 0 4px; }
 .sending p { color: var(--muted); margin: 0; }
-.spinner { width: 54px; height: 54px; margin: 0 auto; border-radius: 50%; border: 5px solid #fde2e7; border-top-color: var(--blood); animation: spin 1s linear infinite; }
+.spinner { width: 54px; height: 54px; margin: 0 auto; border-radius: 50%; border: 5px solid #dcfce7; border-top-color: var(--brand); animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 #btn-retry { margin-top: 14px; }
 
 .trophy { font-size: 3rem; line-height: 1; animation: pop .6s cubic-bezier(.2,1.6,.4,1) both; }
 @keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
-.result h2 { margin: 8px 0 2px; font-size: 1.6rem; color: var(--blood-deep); }
+.result h2 { margin: 8px 0 2px; font-size: 1.6rem; color: var(--brand-deep); }
 .r-who { color: var(--muted); margin: 0 0 16px; font-size: .92rem; }
 
 .score-ring { position: relative; width: 190px; height: 190px; margin: 0 auto; }
 .score-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
 .score-ring circle { fill: none; stroke-width: 11; }
-.score-ring .track { stroke: #fde2e7; }
-.score-ring .bar { stroke: var(--blood); stroke-linecap: round; stroke-dasharray: 326.73; stroke-dashoffset: 326.73; transition: stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1); }
+.score-ring .track { stroke: #dcfce7; }
+.score-ring .bar { stroke: var(--brand); stroke-linecap: round; stroke-dasharray: 326.73; stroke-dashoffset: 326.73; transition: stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1); }
 .score-text { position: absolute; inset: 0; display: grid; place-content: center; }
-.score-text strong { font-size: 3rem; font-weight: 800; line-height: 1; color: var(--blood-deep); font-variant-numeric: tabular-nums; }
+.score-text strong { font-size: 3rem; font-weight: 800; line-height: 1; color: var(--brand-deep); font-variant-numeric: tabular-nums; }
 .score-text span { color: var(--muted); font-weight: 600; font-size: .9rem; }
-.r-percent { font-size: 1.15rem; font-weight: 700; margin: 10px 0 18px; color: var(--blood-dark); }
+.r-percent { font-size: 1.15rem; font-weight: 700; margin: 10px 0 18px; color: var(--brand-dark); }
 
 .r-stats { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.r-stats li { background: #faf5f8; border-radius: 12px; padding: 10px 4px; }
+.r-stats li { background: #f3faf5; border-radius: 12px; padding: 10px 4px; }
 .r-stats span { display: block; font-size: .72rem; color: var(--muted); }
 .r-stats strong { font-size: .92rem; }
 .r-msg { font-weight: 600; margin: 0 0 8px; }
@@ -249,7 +249,7 @@ input { user-select: text; -webkit-user-select: text; }
 .toast {
   position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom));
   transform: translate(-50%, 140%);
-  background: #1f1a24; color: #fff; padding: 12px 18px; border-radius: 12px;
+  background: #17211b; color: #fff; padding: 12px 18px; border-radius: 12px;
   font-size: .9rem; font-weight: 500; max-width: calc(100% - 32px); text-align: center;
   box-shadow: 0 10px 30px rgba(0,0,0,.25); z-index: 50;
   transition: transform .3s ease; pointer-events: none;
@@ -293,7 +293,7 @@ input { user-select: text; -webkit-user-select: text; }
             <li>Each question has <b>1 minute</b>. When time runs out, the question disappears and the next one comes.</li>
             <li>You can go to the next question only <b>after answering</b>.</li>
             <li><b>No going back.</b> You cannot return to a question.</li>
-            <li>Each question is worth <b>2 marks</b>. For "Select TWO/FOUR" questions, choose all the correct answers to get the marks.</li>
+            <li>Each question is worth <b>2 marks</b>. Some questions have more than one correct answer: tick every correct answer, and no wrong ones, to get the marks.</li>
             <li>You can do this quiz <b>only once</b>. Your marks show at the end.</li>
             <li>Stay on this page. Leaving the page is recorded.</li>
           </ol>
@@ -446,40 +446,40 @@ input { user-select: text; -webkit-user-select: text; }
   /* ---------------- QUESTIONS (no answers here) ---------------- */
   var TF = [{ k: 'T', t: 'True' }, { k: 'F', t: 'False' }];
   var QUESTIONS = [
-    { id: 1, type: 'single', text: 'What is the main job of the human circulatory system?',
+    { id: 1, topic: 'general', type: 'single', text: 'What is the main job of the human circulatory system?',
       options: [{ k: 'A', t: 'To help the body digest food' }, { k: 'B', t: 'To transport blood, oxygen and nutrients around the body' }, { k: 'C', t: 'To make bones grow' }, { k: 'D', t: 'To control body movement' }] },
-    { id: 2, type: 'single', text: 'Which organ pumps blood around the body?',
+    { id: 2, topic: 'general', type: 'single', text: 'Which organ pumps blood around the body?',
       options: [{ k: 'A', t: 'Lungs' }, { k: 'B', t: 'Brain' }, { k: 'C', t: 'Heart' }, { k: 'D', t: 'Stomach' }] },
-    { id: 3, type: 'tf', text: 'The heart is a muscular organ that pumps blood.', options: TF },
-    { id: 4, type: 'single', text: 'Which blood vessels carry blood away from the heart?',
+    { id: 3, topic: 'general', type: 'tf', text: 'The heart is a muscular organ that pumps blood.', options: TF },
+    { id: 4, topic: 'vessels', type: 'single', text: 'Which blood vessels carry blood away from the heart?',
       options: [{ k: 'A', t: 'Veins' }, { k: 'B', t: 'Arteries' }, { k: 'C', t: 'Capillaries' }, { k: 'D', t: 'Nerves' }] },
-    { id: 5, type: 'single', text: 'Which blood vessels carry blood back towards the heart?',
+    { id: 5, topic: 'vessels', type: 'single', text: 'Which blood vessels carry blood back towards the heart?',
       options: [{ k: 'A', t: 'Veins' }, { k: 'B', t: 'Arteries' }, { k: 'C', t: 'Capillaries' }, { k: 'D', t: 'Bones' }] },
-    { id: 6, type: 'single', text: 'What is the main function of capillaries?',
+    { id: 6, topic: 'vessels', type: 'single', text: 'What is the main function of capillaries?',
       options: [{ k: 'A', t: 'They pump blood' }, { k: 'B', t: 'They store blood' }, { k: 'C', t: 'They allow substances to pass between blood and body cells' }, { k: 'D', t: 'They make blood' }] },
-    { id: 7, type: 'tf', text: 'Arteries usually have thick, strong and elastic walls because blood flows through them under high pressure.', options: TF },
-    { id: 8, type: 'single', text: 'What is the main use of valves in veins?',
+    { id: 7, topic: 'vessels', type: 'tf', text: 'Arteries usually have thick, strong and elastic walls because blood flows through them under high pressure.', options: TF },
+    { id: 8, topic: 'vessels', type: 'single', text: 'What is the main use of valves in veins?',
       options: [{ k: 'A', t: 'To make blood red' }, { k: 'B', t: 'To stop blood from flowing backwards' }, { k: 'C', t: 'To pump blood out of the heart' }, { k: 'D', t: 'To carry air' }] },
-    { id: 9, type: 'tf', text: 'Most veins contain valves that help blood move in one direction towards the heart.', options: TF },
-    { id: 10, type: 'multi', select: 2, text: 'Which are functions of the circulatory system? Select TWO.',
+    { id: 9, topic: 'vessels', type: 'tf', text: 'Most veins contain valves that help blood move in one direction towards the heart.', options: TF },
+    { id: 10, topic: 'general', type: 'multi', text: 'Which are functions of the circulatory system?',
       options: [{ k: 'A', t: 'Carrying oxygen to body cells' }, { k: 'B', t: 'Carrying nutrients to body cells' }, { k: 'C', t: 'Breaking food into smaller pieces in the stomach' }, { k: 'D', t: 'Making the body\u2019s bones' }] },
-    { id: 11, type: 'single', text: 'Which part of the blood carries oxygen around the body?',
+    { id: 11, topic: 'blood', type: 'single', text: 'Which part of the blood carries oxygen around the body?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 12, type: 'single', text: 'Which blood component helps the body fight germs and infections?',
+    { id: 12, topic: 'blood', type: 'single', text: 'Which blood component helps the body fight germs and infections?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 13, type: 'single', text: 'Which blood component helps blood to clot and stop bleeding?',
+    { id: 13, topic: 'blood', type: 'single', text: 'Which blood component helps blood to clot and stop bleeding?',
       options: [{ k: 'A', t: 'Plasma' }, { k: 'B', t: 'Red blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'White blood cells' }] },
-    { id: 14, type: 'single', text: 'What is the liquid part of blood called?',
+    { id: 14, topic: 'blood', type: 'single', text: 'What is the liquid part of blood called?',
       options: [{ k: 'A', t: 'Plasma' }, { k: 'B', t: 'Platelets' }, { k: 'C', t: 'Haemoglobin' }, { k: 'D', t: 'Capillary' }] },
-    { id: 15, type: 'multi', select: 4, text: 'Which are parts of blood? Select FOUR.',
+    { id: 15, topic: 'blood', type: 'multi', text: 'Which are parts of blood?',
       options: [{ k: 'A', t: 'Red blood cells' }, { k: 'B', t: 'White blood cells' }, { k: 'C', t: 'Platelets' }, { k: 'D', t: 'Plasma' }] },
-    { id: 16, type: 'tf', text: 'Anaemia can happen when a person has too little haemoglobin or too few healthy red blood cells.', options: TF },
-    { id: 17, type: 'single', text: 'Which disease affects the way blood sugar is controlled, rather than being a disease of the blood itself?',
+    { id: 16, topic: 'disorders', type: 'tf', text: 'Anaemia can happen when a person has too little haemoglobin or too few healthy red blood cells.', options: TF },
+    { id: 17, topic: 'disorders', type: 'single', text: 'Which disease affects the way blood sugar is controlled, rather than being a disease of the blood itself?',
       options: [{ k: 'A', t: 'Sickle cell disease' }, { k: 'B', t: 'Haemophilia' }, { k: 'C', t: 'Anaemia' }, { k: 'D', t: 'Diabetes' }] },
-    { id: 18, type: 'single', text: 'What is sickle cell disease?',
+    { id: 18, topic: 'disorders', type: 'single', text: 'What is sickle cell disease?',
       options: [{ k: 'A', t: 'A condition in which some red blood cells become hard and sickle-shaped' }, { k: 'B', t: 'An infection caused by a virus in the lungs' }, { k: 'C', t: 'A disease that makes bones disappear' }, { k: 'D', t: 'A condition in which the heart stops growing' }] },
-    { id: 19, type: 'tf', text: 'Haemophilia is a condition in which blood does not clot properly, so bleeding may last longer.', options: TF },
-    { id: 20, type: 'multi', select: 2, text: 'Which habits help keep the heart and circulatory system healthy? Select TWO.',
+    { id: 19, topic: 'disorders', type: 'tf', text: 'Haemophilia is a condition in which blood does not clot properly, so bleeding may last longer.', options: TF },
+    { id: 20, topic: 'general', type: 'multi', text: 'Which habits help keep the heart and circulatory system healthy?',
       options: [{ k: 'A', t: 'Being physically active' }, { k: 'B', t: 'Eating a balanced diet' }, { k: 'C', t: 'Smoking cigarettes' }, { k: 'D', t: 'Eating only sugary foods' }] }
   ];
   var TOTAL_MARKS = QUESTIONS.length * CONFIG.MARKS_PER_QUESTION;
@@ -507,13 +507,40 @@ input { user-select: text; -webkit-user-select: text; }
     });
     window.scrollTo(0, 0);
   }
+  // Strong random numbers (crypto) so every learner gets a truly different order
+  function randInt(n) {
+    if (window.crypto && crypto.getRandomValues) {
+      var buf = new Uint32Array(1), limit = Math.floor(4294967296 / n) * n;
+      do { crypto.getRandomValues(buf); } while (buf[0] >= limit);
+      return buf[0] % n;
+    }
+    return Math.floor(Math.random() * n);
+  }
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
+      var j = randInt(i + 1);
       var t = a[i]; a[i] = a[j]; a[j] = t;
     }
     return a;
+  }
+  // Shuffle the questions so that questions on the same topic, and True/False
+  // questions, are never next to each other (one cannot give a hint for the next).
+  function shuffleQuestions(qs) {
+    var ids = qs.map(function (q) { return q.id; });
+    function ok(order) {
+      for (var i = 1; i < order.length; i++) {
+        var a = QMAP[order[i - 1]], b = QMAP[order[i]];
+        if (a.topic === b.topic) return false;
+        if (a.type === 'tf' && b.type === 'tf') return false;
+      }
+      return true;
+    }
+    for (var tries = 0; tries < 20000; tries++) {
+      var order = shuffle(ids);
+      if (ok(order)) return order;
+    }
+    return shuffle(ids); // fallback (practically never needed)
   }
   function cleanSpaces(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
   function titleCase(s) { return s.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, function (m, p, c) { return p + c.toUpperCase(); }); }
@@ -693,7 +720,7 @@ input { user-select: text; -webkit-user-select: text; }
      ================================================================ */
   function beginAttempt(who) {
     var order = QUESTIONS.map(function (q) { return q.id; });
-    if (CONFIG.SHUFFLE_QUESTIONS) order = shuffle(order);
+    if (CONFIG.SHUFFLE_QUESTIONS) order = shuffleQuestions(QUESTIONS);
     var optOrder = {};
     QUESTIONS.forEach(function (q) {
       var keys = q.options.map(function (o) { return o.k; });
@@ -736,7 +763,7 @@ input { user-select: text; -webkit-user-select: text; }
 
     var badge = $('q-type');
     badge.className = 'badge' + (q.type === 'multi' ? ' multi' : q.type === 'tf' ? ' tf' : '');
-    badge.textContent = q.type === 'multi' ? 'Select ' + (q.select === 2 ? 'TWO' : q.select === 4 ? 'FOUR' : q.select)
+    badge.textContent = q.type === 'multi' ? 'Choose all correct answers'
       : q.type === 'tf' ? 'True or False' : 'Choose one';
 
     $('q-text').textContent = n + '. ' + q.text;
@@ -780,8 +807,7 @@ input { user-select: text; -webkit-user-select: text; }
     if (q.type === 'multi') {
       var at = sel.indexOf(key);
       if (at >= 0) sel.splice(at, 1);
-      else if (sel.length < q.select) sel.push(key);
-      else { toast('You can choose only ' + q.select + '. Untick one first.'); return; }
+      else sel.push(key);
     } else {
       sel = [key];
     }
@@ -791,22 +817,21 @@ input { user-select: text; -webkit-user-select: text; }
   }
 
   function isAnswered(q, sel) {
-    return q.type === 'multi' ? sel.length === q.select : sel.length === 1;
+    return q.type === 'multi' ? sel.length >= 1 : sel.length === 1;
   }
 
   function refreshSelection() {
     var q = currentQ();
     var sel = state.sel;
-    var full = q.type === 'multi' && sel.length >= q.select;
     Array.prototype.forEach.call($('q-options').children, function (b) {
       var on = sel.indexOf(b.dataset.key) >= 0;
       b.setAttribute('aria-checked', on ? 'true' : 'false');
-      b.classList.toggle('disabled', full && !on);
     });
     var ok = isAnswered(q, sel);
     $('btn-next').disabled = !ok;
     var hint = '';
-    if (q.type === 'multi') hint = 'Chosen ' + sel.length + ' of ' + q.select + (ok ? ' \u2714' : '');
+    // The number of correct answers is never shown
+    if (q.type === 'multi') hint = 'More than one answer may be correct. Tick every correct answer.';
     else if (!ok) hint = 'Choose an answer to continue.';
     $('q-hint').textContent = hint;
   }
