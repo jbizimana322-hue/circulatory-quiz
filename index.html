@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#9f1239">
+  <title>Human Circulatory System Quiz | Cream Land Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-cells" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <main class="app" id="app">
+
+    <!-- ============ START SCREEN ============ -->
+    <section class="screen active" id="screen-start" aria-labelledby="start-title">
+      <header class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 56s-20-12.4-20-28A11 11 0 0 1 32 21a11 11 0 0 1 20 7c0 15.6-20 28-20 28z" fill="currentColor"/><path d="M14 33h10l4-7 6 13 4-6h12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="school">Cream Land Academy</p>
+        <h1 id="start-title">The Human Circulatory System</h1>
+        <p class="subtitle">Science Quiz</p>
+      </header>
+
+      <div class="card">
+        <ul class="facts">
+          <li><strong>20</strong><span>Questions</span></li>
+          <li><strong>40</strong><span>Marks</span></li>
+          <li><strong>1 min</strong><span>Per question</span></li>
+        </ul>
+
+        <details class="rules" open>
+          <summary>Quiz rules</summary>
+          <ol>
+            <li>Each question has <b>1 minute</b>. When time runs out, the question disappears and the next one comes.</li>
+            <li>You can go to the next question only <b>after answering</b>.</li>
+            <li><b>No going back.</b> You cannot return to a question.</li>
+            <li>Each question is worth <b>2 marks</b>. For "Select TWO/FOUR" questions, choose all the correct answers to get the marks.</li>
+            <li>You can do this quiz <b>only once</b>. Your marks show at the end.</li>
+            <li>Stay on this page. Leaving the page is recorded.</li>
+          </ol>
+        </details>
+
+        <form id="start-form" novalidate autocomplete="off">
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" maxlength="60" placeholder="e.g. Uwase Aline" required>
+            <small class="err" id="e-name"></small>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="f-class">Class</label>
+              <input id="f-class" name="class" type="text" maxlength="20" placeholder="e.g. P6 A" required>
+              <small class="err" id="e-class"></small>
+            </div>
+            <div class="field">
+              <label for="f-id">Student ID</label>
+              <input id="f-id" name="id" type="text" maxlength="12" placeholder="e.g. CLA-560" required autocapitalize="characters" spellcheck="false">
+              <small class="err" id="e-id"></small>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-date">Date</label>
+            <input id="f-date" type="text" readonly tabindex="-1" aria-readonly="true">
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="f-agree">
+            <span>I have read the rules and I am ready to start.</span>
+          </label>
+          <small class="err" id="e-agree"></small>
+
+          <p class="form-msg" id="form-msg" role="alert"></p>
+
+          <button type="submit" class="btn btn-primary btn-lg" id="btn-start">
+            <span class="btn-label">Start quiz</span>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p class="mode-note" id="mode-note" hidden></p>
+      </div>
+    </section>
+
+    <!-- ============ QUIZ SCREEN ============ -->
+    <section class="screen" id="screen-quiz" aria-live="polite">
+      <div class="quiz-top">
+        <div class="who">
+          <span class="who-name" id="q-who"></span>
+          <span class="who-meta" id="q-meta"></span>
+        </div>
+        <div class="timer" id="timer" role="timer" aria-label="Time left">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <circle class="track" cx="22" cy="22" r="19"/>
+            <circle class="bar" id="timer-bar" cx="22" cy="22" r="19"/>
+          </svg>
+          <span id="timer-text">60</span>
+        </div>
+      </div>
+
+      <div class="progress" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+
+      <article class="card qcard" id="qcard">
+        <div class="qhead">
+          <span class="qnum" id="q-num">Question 1 of 20</span>
+          <span class="badge" id="q-type">Choose one</span>
+        </div>
+        <h2 class="qtext" id="q-text"></h2>
+        <div class="options" id="q-options"></div>
+        <p class="hint" id="q-hint"></p>
+        <button type="button" class="btn btn-primary btn-lg" id="btn-next" disabled>
+          <span class="btn-label">Next question</span>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="marks-note">2 marks</p>
+      </article>
+    </section>
+
+    <!-- ============ RESULT SCREEN ============ -->
+    <section class="screen" id="screen-result" aria-live="polite">
+      <div class="card result">
+        <div id="result-sending" class="sending">
+          <div class="spinner" aria-hidden="true"></div>
+          <h2>Submitting your answers…</h2>
+          <p>Please do not close this page.</p>
+          <p class="form-msg" id="send-msg" role="alert"></p>
+          <button type="button" class="btn btn-primary" id="btn-retry" hidden>Try again</button>
+        </div>
+
+        <div id="result-done" hidden>
+          <div class="trophy" id="r-emoji" aria-hidden="true">🎉</div>
+          <h2 id="r-title">Well done!</h2>
+          <p class="r-who" id="r-who"></p>
+
+          <div class="score-ring" id="score-ring">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="track" cx="60" cy="60" r="52"/>
+              <circle class="bar" id="score-bar" cx="60" cy="60" r="52"/>
+            </svg>
+            <div class="score-text">
+              <strong id="r-score">0</strong>
+              <span id="r-total">/ 40 marks</span>
+            </div>
+          </div>
+          <p class="r-percent" id="r-percent"></p>
+
+          <ul class="r-stats">
+            <li><span>Answered</span><strong id="r-answered"></strong></li>
+            <li><span>Time taken</span><strong id="r-time"></strong></li>
+            <li><span>Date</span><strong id="r-date"></strong></li>
+          </ul>
+          <p class="r-msg" id="r-msg"></p>
+          <p class="r-note" id="r-note">Your answers have been sent to your teacher.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="assertive"></div>
+
+  <noscript><div class="noscript">Please turn on JavaScript to take this quiz.</div></noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
